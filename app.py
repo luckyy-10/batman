@@ -328,7 +328,7 @@ if S.step == "intro":
 elif S.step == "car":
     st.markdown(f"""<div class="bat-card">{bat_logo()}
   <h2 style="font-size:1rem">Choose a Batmobile</h2>
-  <p>You gotta save the world, umm but not rn sry cuz you're w me so which one? And I've got a fav one there we'll if you picked the same one</p></div>""", unsafe_allow_html=True)
+  <p>You gotta save the world, umm but not rn sry cuz you're w me so which one? And I've got a fav one there so we'll see if you picked the same one</p></div>""", unsafe_allow_html=True)
 
     cols = st.columns(len(CARS))
     for i, (col, (name, car)) in enumerate(zip(cols, CARS.items())):
@@ -379,8 +379,8 @@ elif S.step == "exit":
 
 # PICK A SPOT
 elif S.step == "spot":
-    st.markdown("""<div class="bat-card"><h2>Pick our final stop</h2>
-  <p>So where do you feel like going huh! sad its just virtual ^^ </p></div>""", unsafe_allow_html=True)
+    st.markdown("""<div class="bat-card"><h2>Pick a spot</h2>
+  <p>So where do you feel like going huh! sad its just virtual :( </p></div>""", unsafe_allow_html=True)
     for i, (name, spot) in enumerate(SPOTS.items()):
         if os.path.exists(path(spot["img"])):
             art = f'<img class="spot-pic" src="{img_uri(spot["img"])}">'
