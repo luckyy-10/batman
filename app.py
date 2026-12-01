@@ -266,7 +266,7 @@ function mv(e){active=true;const b=c.getBoundingClientRect(),t=e.touches?e.touch
 c.addEventListener("pointermove",mv);c.addEventListener("pointerdown",mv);c.addEventListener("touchmove",mv,{passive:false});
 function done(){document.getElementById("fh").textContent="Mission complete, __HIM__.";
   document.getElementById("fp").textContent="__FINALE__";
-  setTimeout(()=>document.getElementById("fin").style.display="flex",700);}
+  setTimeout(()=>document.getElementById("fin").style.display="flex",1000);}
 function f(){
   const t=Date.now()/600;
   if(bgReady){
