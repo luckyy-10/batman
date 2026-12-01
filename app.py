@@ -370,7 +370,7 @@ elif S.step == "cockpit":
 # EXIT GRAPHICS
 elif S.step == "exit":
     st.markdown("""<div class="bat-card" style="padding:16px 20px">
-  <h2 style="font-size:1.4rem;margin-bottom:4px">Taking the exit...</h2>
+  <h2 style="font-size:1.4rem;margin-bottom:4px">Taking the exit...WROOMMM</h2>
   <p>Hold on tight.</p></div>""", unsafe_allow_html=True)
     components.html(EXIT_HTML.replace("__COLOR__", CARS[S.car]["color"]), height=270)
     clear_below()
