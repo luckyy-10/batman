@@ -8,7 +8,7 @@ import streamlit as st
 import streamlit.components.v1 as components
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-st.set_page_config(page_title="Virtual Date 💌", page_icon="🎀", layout="centered")
+st.set_page_config(page_title="Batmannn", page_icon="🎀", layout="centered")
 
 # ---------------- EDIT ME ----------------
 CFG = {
